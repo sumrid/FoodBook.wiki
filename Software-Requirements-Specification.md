@@ -5,9 +5,17 @@
     * [เทคโนโลยีที่ใช้](#เทคโนโลยีที่ใช้)
     * [อ้างอิง](#อ้างอิง)
   * [Overall Description](#overall-description)
-    * [Product Perspective](#)
-    * [Product Features](#)
+    * [Product Perspective](#product-perspective)
+    * [Product Features](#product-features)
   * [System Features](#system-features)
+    * [ลงทะเบียน](#ลงทะเบียน)
+    * [เข้าสู่ระบบ](#เข้าสู่ระบบ)
+    * [ดูสูตรอาหาร](#ดูสูตรอาหาร)
+    * [โพสสูตรอาหาร](#โพสสูตรอาหาร)
+    * [ค้นหาสูตรอาหาร](#ค้นหาสูตรอาหาร)
+    * [แสดงความคิดเห็น](#แสดงความคิดเห็น)
+    * [แก้ไขข้อมูลส่วนตัว](#แก้ไขข้อมูลส่วนตัว)
+    * [ถูกใจสูตรอาหาร](#ถูกใจสูตรอาหาร)
 
 # Introduction
 
@@ -28,9 +36,7 @@
 
 # Overall Description
 * ### Product Perspective
-  ![use-case](https://d2slcw3kip6qmk.cloudfront.net/marketing/pages/chart/what-is-a-use-case-diagram-in-UML/UML_use_case_example1-750x731.png)
-
-  > ตัวอย่าง use-case !! เปลี่ยนทีหลัง
+  ![use-case](https://i.imgur.com/aLiLbD7.png)
 
 * ### Product Features
   * เขียนสูตรอาหารและโพส
@@ -51,4 +57,78 @@
   * ความละเอียดหน้าจอไม่ต่ำกว่า  xx*xx pixel
 
 # System Features
-  * ### เขียนสูตรอาหารและโพส
+  * ### ลงทะเบียน
+    |Use case name:|ลงทะเบียน|
+    |------|-----|
+    |Description:| .......... |
+    |Pre-Condition:| .......... |
+    |Post-Condition(s):| .......... |
+    |Basic Flow:| .......... |
+    |Alternative Flows:| .......... |
+
+  * ### เข้าสู่ระบบ
+    |Use case name:|เข้าสู่ระบบ|
+    |------|-----|
+    |Description:| .......... |
+    |Pre-Condition:| .......... |
+    |Post-Condition(s):| .......... |
+    |Basic Flow:| .......... |
+    |Alternative Flows:| .......... |
+
+  * ### ดูสูตรอาหาร
+    |Use case name:|ดูสูตรอาหาร|
+    |------|-----|
+    |Description:| .......... |
+    |Pre-Condition:| .......... |
+    |Post-Condition(s):| .......... |
+    |Basic Flow:| .......... |
+    |Alternative Flows:| .......... |
+
+  * ### โพสสูตรอาหาร
+    |Use case name:|โพสสูตรอาหาร|
+    |------|-----|
+    |Description:| .......... |
+    |Pre-Condition:| .......... |
+    |Post-Condition(s):| .......... |
+    |Basic Flow:| .......... |
+    |Alternative Flows:| .......... |
+
+  * ### ค้นหาสูตรอาหาร
+    |Use case name:|ค้นหาสูตรอาหาร|
+    |------|-----|
+    |Description:| .......... |
+    |Pre-Condition:| .......... |
+    |Post-Condition(s):| .......... |
+    |Basic Flow:| .......... |
+    |Alternative Flows:| .......... |
+
+  * ### แสดงความคิดเห็น
+    |Use case name:|แสดงความคิดเห็น|
+    |------|-----|
+    |Description:| .......... |
+    |Pre-Condition:| .......... |
+    |Post-Condition(s):| .......... |
+    |Basic Flow:| .......... |
+    |Alternative Flows:| .......... |
+
+  * ### แก้ไขข้อมูลส่วนตัว
+    |Use case name:|แก้ไขข้อมูลส่วนตัว|
+    |------|-----|
+    |Description:| .......... |
+    |Pre-Condition:| .......... |
+    |Post-Condition(s):| .......... |
+    |Basic Flow:| .......... |
+    |Alternative Flows:| .......... |
+
+  * ### ถูกใจสูตรอาหาร
+    |Use case name:|ถูกใจสูตรอาหาร|
+    |------|-----|
+    |Description:| .......... |
+    |Pre-Condition:| .......... |
+    |Post-Condition(s):| .......... |
+    |Basic Flow:| .......... |
+    |Alternative Flows:| .......... |
+
+# External Interface Requirements
+  * ### User Interfaces
+    Design Guideline - [Google Material Design](https://material.io/design/)
