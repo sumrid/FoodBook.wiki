@@ -78,11 +78,11 @@
   * ### ดูสูตรอาหาร
     |Use case name:|ดูสูตรอาหาร|
     |------|-----|
-    |Description:| .......... |
-    |Pre-Condition:| .......... |
-    |Post-Condition(s):| .......... |
-    |Basic Flow:| .......... |
-    |Alternative Flows:| .......... |
+    |Description:|ผู้ใช้เข้าดูสูตรอาหารที่มีในระบบ|
+    |Pre-Condition:|-|
+    |Post-Condition(s):|หน้าจอแสดงสูตรอาหาร|
+    |Basic Flow:|1. ผู้ใช้กดเลือกชื่ออาหาร<br>2. หน้าจอแสดงภาพอาหารและสูตรการทำ|
+    |Alternative Flows:|-|
 
   * ### โพสสูตรอาหาร
     |Use case name:|โพสสูตรอาหาร|
