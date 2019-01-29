@@ -7,6 +7,8 @@
   * [Overall Description](#overall-description)
     * [Product Perspective](#product-perspective)
     * [Product Features](#product-features)
+    * [User Classes and Characteristics](#User-Classes-and-Characteristics)
+    * [Operating Environment](#Operating-Environment)
   * [System Features](#system-features)
     * [ลงทะเบียน](#ลงทะเบียน)
     * [เข้าสู่ระบบ](#เข้าสู่ระบบ)
@@ -16,6 +18,7 @@
     * [แสดงความคิดเห็น](#แสดงความคิดเห็น)
     * [แก้ไขข้อมูลส่วนตัว](#แก้ไขข้อมูลส่วนตัว)
     * [ถูกใจสูตรอาหาร](#ถูกใจสูตรอาหาร)
+  * [External Interface Requirements](#External-Interface-Requirements)
 
 # Introduction
 
