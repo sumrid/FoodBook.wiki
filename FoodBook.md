@@ -1,4 +1,3 @@
-# FoodBook
 แอพลิเคชั่นแบ่งบันสูตรอาหาร บนระบบปฏิบัติการ Android <br>
 
 ![Imgur](https://i.imgur.com/cfVksG0m.jpg)
